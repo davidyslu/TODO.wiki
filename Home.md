@@ -6,4 +6,4 @@ This repository is my practice to implement a simple TODO-list in Vue/Vuex. For 
 
 ## Contents
 
-* [Release Logs]()
+* [Release Logs](https://github.com/yungshenglu/Vue-TodoList/wiki/Release-Logs)
