@@ -39,6 +39,8 @@
         * Enable for user-login mechanisms
         * Enable to add a new list for a different purpose
 * `26 APR 2020` - Fix [Issue#1](https://github.com/yungshenglu/Vue-TodoList/issues/1) (v1.01)
-   * Features:
+    * Features:
         * Fix the errors in this issue
         * Fix the mechanism of edit mode to false automatically after toggling the item to be done
+    * TODO:
+        * Add an error report link for user to report 
