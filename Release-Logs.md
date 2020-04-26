@@ -38,6 +38,6 @@
     * TODO:
         * Enable for user-login mechanisms
         * Enable to add a new list for a different purpose
-* `26 APR 2020` - Fix (v1.01)
+* `26 APR 2020` - Fix [Issue#1](https://github.com/yungshenglu/Vue-TodoList/issues/1) (v1.01)
    * Features:
         * 
